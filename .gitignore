@@ -1,25 +1,18 @@
+```
+# Compiled and binary files
 *.o
 *.obj
-*.exe
-tic_tac_toe
-a.out
+*.out
+
+# Dependencies
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-venv/
-env/
-ENV/
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
+
+# Logs and temp files
 *.log
-build/
-dist/
-*.egg-info/
-ai_output.txt
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
